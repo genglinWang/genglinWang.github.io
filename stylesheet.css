@@ -71,6 +71,15 @@ h1 {
   letter-spacing: -0.025em;
 }
 
+.name-zh {
+  color: inherit;
+  font-family: "Kaiti SC", "STKaiti", "KaiTi", "Noto Serif CJK SC", serif;
+  font-size: 1.05em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
 .profile-intro p + p {
   margin-top: 10px;
 }
